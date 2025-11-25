@@ -1,0 +1,28 @@
+/* CSS khusus untuk Panel Siswa, Guru, dan Admin */
+
+/* Berlaku untuk halaman siswa, guru, dan admin */
+body.siswa-dashboard .admin-sidebar,
+body.guru-dashboard .admin-sidebar,
+body.admin-dashboard .admin-sidebar {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 50%, #2c3e50 100%) !important;
+}
+
+body.siswa-dashboard .admin-logo h4,
+body.guru-dashboard .admin-logo h4,
+body.admin-dashboard .admin-logo h4 {
+    background: linear-gradient(135deg, #1a252f 0%, #2c3e50 100%) !important;
+    color: #ecf0f1 !important;
+}
+
+body.siswa-dashboard .admin-nav ul li a,
+body.guru-dashboard .admin-nav ul li a,
+body.admin-dashboard .admin-nav ul li a {
+    color: #bdc3c7 !important;
+}
+
+body.siswa-dashboard .admin-nav ul li a:hover,
+body.guru-dashboard .admin-nav ul li a:hover,
+body.admin-dashboard .admin-nav ul li a:hover {
+    background: linear-gradient(90deg, rgba(52, 152, 219, 0.2) 0%, transparent 100%) !important;
+    color: #3498db !important;
+}

@@ -1,0 +1,19 @@
+# Allow PDF files to be accessed
+<Files "*.pdf">
+    Order allow,deny
+    Allow from all
+</Files>
+
+# Set proper MIME type for PDF
+<IfModule mod_mime.c>
+    AddType application/pdf .pdf
+</IfModule>
+
+# Prevent directory browsing
+Options -Indexes
+
+# Only allow PDF files
+<FilesMatch "\.(?!pdf$)[^.]+$">
+    Order deny,allow
+    Deny from all
+</FilesMatch>

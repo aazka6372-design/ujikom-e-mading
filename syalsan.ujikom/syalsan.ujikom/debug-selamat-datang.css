@@ -1,0 +1,101 @@
+/* DEBUG CSS - FORCE SELAMAT DATANG TO SHOW */
+
+/* Reset semua kemungkinan styling yang mengganggu */
+* {
+    box-sizing: border-box;
+}
+
+/* Force display untuk trending area */
+.trending-area {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    z-index: 1 !important;
+}
+
+.trending-main {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.trending-tittle {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    z-index: 10 !important;
+    background: white !important;
+    padding: 20px !important;
+    margin: 20px 0 !important;
+}
+
+/* FORCE SELAMAT DATANG BUTTON */
+.trending-tittle strong {
+    /* Reset semua kemungkinan override */
+    all: unset !important;
+    
+    /* Set styling yang diinginkan */
+    display: inline-block !important;
+    background: #ff0b0b !important;
+    background-color: #ff0b0b !important;
+    color: #ffffff !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    text-transform: uppercase !important;
+    padding: 11px 20px !important;
+    border-radius: 5px !important;
+    text-align: center !important;
+    min-width: 146px !important;
+    line-height: 1 !important;
+    margin-bottom: 15px !important;
+    
+    /* Force visibility */
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    z-index: 999 !important;
+    
+    /* Remove any potential hiding effects */
+    clip: none !important;
+    clip-path: none !important;
+    overflow: visible !important;
+    text-indent: 0 !important;
+    
+    /* Remove any transforms */
+    transform: none !important;
+    -webkit-transform: none !important;
+    
+    /* Remove any filters */
+    filter: none !important;
+    -webkit-filter: none !important;
+    
+    /* Force text color */
+    -webkit-text-fill-color: #ffffff !important;
+    -moz-text-fill-color: #ffffff !important;
+    text-shadow: none !important;
+    
+    /* Remove pseudo elements */
+    content: "Selamat datang" !important;
+}
+
+.trending-tittle strong::before,
+.trending-tittle strong::after {
+    display: none !important;
+    content: none !important;
+}
+
+/* Tambahkan border debug untuk melihat posisi */
+.trending-tittle strong {
+    border: 3px solid #00ff00 !important;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.8) !important;
+}
+
+/* Pastikan container tidak menyembunyikan */
+.container,
+.row,
+.col-lg-12 {
+    overflow: visible !important;
+    position: relative !important;
+}

@@ -1,0 +1,96 @@
+/* Warna asli yang diperbaiki - mengembalikan warna kategori */
+
+/* Warna kategori yang benar */
+.color1 {
+    background: #ffe7e6 !important;
+}
+
+.color2 {
+    background: #f4ffd5 !important;
+}
+
+.color3 {
+    background: #e1fcff !important;
+}
+
+.color4 {
+    background: #fff9c6 !important;
+}
+
+/* Background utama tetap putih */
+body {
+    background: #ffffff;
+}
+
+/* Trending area dengan warna asli */
+.trending-area {
+    background: #ffffff;
+}
+
+.trending-main {
+    background: #ffffff;
+}
+
+/* Header area */
+.header-area {
+    background: #ffffff;
+}
+
+.header-area .header-bottom {
+    background: #ffffff;
+    border-bottom: 1px solid #eee;
+}
+
+.header-area .header-mid {
+    background: #ffffff;
+}
+
+/* Navigation menu */
+.main-header .main-menu ul li a {
+    color: #002e5b;
+}
+
+.main-header .main-menu ul li:hover > a {
+    color: #fc3f00;
+}
+
+/* Trending title dengan warna asli */
+.trending-tittle {
+    background: #ffffff;
+    color: #333333;
+}
+
+.trending-tittle strong {
+    background: #ff0b0b;
+    color: #ffffff;
+}
+
+/* Artikel cards */
+.single-bottom,
+.trand-right-single,
+.weekly-single,
+.single-what-news {
+    background: #ffffff;
+}
+
+/* Text colors */
+.trending-area h1,
+.trending-area h2,
+.trending-area h3,
+.trending-area h4,
+.trending-area h5,
+.trending-area h6,
+.trending-area p {
+    color: #333333;
+}
+
+/* Overlay text tetap putih untuk keterbacaan */
+.trend-top-cap,
+.trend-top-cap * {
+    color: #ffffff !important;
+}
+
+/* Footer */
+.footer-area {
+    background: #000000;
+}

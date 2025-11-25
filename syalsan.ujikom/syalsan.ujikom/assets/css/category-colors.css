@@ -1,0 +1,100 @@
+/* Warna Kategori - Perbaikan untuk memastikan warna muncul */
+
+/* Warna kategori utama */
+.color1 {
+    background: #ffe7e6 !important;
+    color: #000 !important;
+}
+
+.color2 {
+    background: #f4ffd5 !important;
+    color: #000 !important;
+}
+
+.color3 {
+    background: #e1fcff !important;
+    color: #000 !important;
+}
+
+.color4 {
+    background: #fff9c6 !important;
+    color: #000 !important;
+}
+
+/* Pastikan span dengan class color berfungsi */
+span.color1 {
+    background: #ffe7e6 !important;
+    color: #000 !important;
+    padding: 8px 15px !important;
+    border-radius: 5px !important;
+    font-size: 11px !important;
+    font-weight: 500 !important;
+    text-transform: uppercase !important;
+    display: inline-block !important;
+    margin-bottom: 10px !important;
+}
+
+span.color2 {
+    background: #f4ffd5 !important;
+    color: #000 !important;
+    padding: 8px 15px !important;
+    border-radius: 5px !important;
+    font-size: 11px !important;
+    font-weight: 500 !important;
+    text-transform: uppercase !important;
+    display: inline-block !important;
+    margin-bottom: 10px !important;
+}
+
+span.color3 {
+    background: #e1fcff !important;
+    color: #000 !important;
+    padding: 8px 15px !important;
+    border-radius: 5px !important;
+    font-size: 11px !important;
+    font-weight: 500 !important;
+    text-transform: uppercase !important;
+    display: inline-block !important;
+    margin-bottom: 10px !important;
+}
+
+span.color4 {
+    background: #fff9c6 !important;
+    color: #000 !important;
+    padding: 8px 15px !important;
+    border-radius: 5px !important;
+    font-size: 11px !important;
+    font-weight: 500 !important;
+    text-transform: uppercase !important;
+    display: inline-block !important;
+    margin-bottom: 10px !important;
+}
+
+/* Untuk elemen trending dan artikel */
+.trending-area .color1,
+.weekly-news-area .color1,
+.whats-news-area .color1 {
+    background: #ffe7e6 !important;
+    color: #000 !important;
+}
+
+.trending-area .color2,
+.weekly-news-area .color2,
+.whats-news-area .color2 {
+    background: #f4ffd5 !important;
+    color: #000 !important;
+}
+
+.trending-area .color3,
+.weekly-news-area .color3,
+.whats-news-area .color3 {
+    background: #e1fcff !important;
+    color: #000 !important;
+}
+
+.trending-area .color4,
+.weekly-news-area .color4,
+.whats-news-area .color4 {
+    background: #fff9c6 !important;
+    color: #000 !important;
+}

@@ -1,0 +1,81 @@
+/* Fix khusus untuk tulisan Selamat Datang - FORCE DISPLAY */
+
+.trending-tittle strong {
+    background: #ff0b0b !important;
+    background-color: #ff0b0b !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    text-shadow: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    font-weight: 500 !important;
+    text-transform: uppercase !important;
+    font-size: 14px !important;
+    padding: 11px 20px !important;
+    line-height: 1 !important;
+    margin-bottom: 15px !important;
+    border-radius: 5px !important;
+    display: inline-block !important;
+    min-width: 146px !important;
+    text-align: center !important;
+    border: none !important;
+    outline: none !important;
+    position: relative !important;
+    z-index: 999 !important;
+    width: auto !important;
+    height: auto !important;
+    max-width: none !important;
+    max-height: none !important;
+    overflow: visible !important;
+}
+
+/* Pastikan tidak ada gradient atau efek lain yang mengganggu */
+.trending-tittle strong::before,
+.trending-tittle strong::after {
+    display: none !important;
+    content: none !important;
+}
+
+/* Override semua kemungkinan styling yang mengganggu */
+.trending-area .trending-tittle strong,
+.trending-main .trending-tittle strong,
+.container .trending-tittle strong,
+body .trending-area .trending-tittle strong,
+html body .trending-area .trending-tittle strong,
+* .trending-tittle strong {
+    background: #ff0b0b !important;
+    background-color: #ff0b0b !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    -moz-text-fill-color: #ffffff !important;
+    text-decoration-color: #ffffff !important;
+    display: inline-block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* Pastikan tidak ada filter atau transform yang mengubah warna */
+.trending-tittle strong {
+    filter: none !important;
+    -webkit-filter: none !important;
+    transform: none !important;
+    -webkit-transform: none !important;
+    clip: none !important;
+    clip-path: none !important;
+}
+
+/* Force container untuk memastikan terlihat */
+.trending-tittle {
+    position: relative !important;
+    z-index: 998 !important;
+    overflow: visible !important;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* Debug - tambahkan border untuk melihat posisi */
+.trending-tittle strong {
+    border: 2px solid #000000 !important;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5) !important;
+}

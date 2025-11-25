@@ -1,0 +1,86 @@
+/* Fix untuk mengembalikan warna background trending area ke warna awal */
+
+.trending-area {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+}
+
+.trending-area .container {
+    background: transparent !important;
+}
+
+.trending-area .trending-main {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+}
+
+.trending-tittle {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    color: #333333 !important;
+}
+
+.trending-tittle strong {
+    background: #ff0b0b !important;
+    background-color: #ff0b0b !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    text-shadow: none !important;
+}
+
+.trending-tittle p {
+    color: #333333 !important;
+}
+
+/* Pastikan text dalam trending area tetap readable */
+.trending-area h2,
+.trending-area h3,
+.trending-area h4,
+.trending-area p,
+.trending-area span {
+    color: #333333 !important;
+}
+
+.trending-area .trend-top-cap h2 a {
+    color: #ffffff !important; /* Keep white text on image overlay */
+}
+
+.trending-area .trend-bottom-cap h4 a {
+    color: #333333 !important;
+}
+
+.trending-area .trand-right-cap h4 a {
+    color: #333333 !important;
+}
+
+/* Override any dark background that might be applied */
+.trending-area,
+.trending-area *:not(.trend-top-cap):not(.trend-top-cap *) {
+    background-color: transparent !important;
+}
+
+.trending-area {
+    background: #ffffff !important;
+}
+
+/* Pastikan tulisan Selamat Datang terlihat dengan jelas */
+.trending-tittle strong,
+.trending-area .trending-tittle strong {
+    background: #ff0b0b !important;
+    background-color: #ff0b0b !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    text-shadow: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    font-weight: 500 !important;
+    text-transform: uppercase !important;
+    font-size: 14px !important;
+    padding: 11px 0px !important;
+    line-height: 1 !important;
+    margin-bottom: 15px !important;
+    border-radius: 5px !important;
+    display: inline-block !important;
+    min-width: 146px !important;
+    text-align: center !important;
+}

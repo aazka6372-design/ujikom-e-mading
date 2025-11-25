@@ -1,0 +1,75 @@
+/* Fix Header Color - Kembali ke warna awal */
+
+/* Header bottom dengan background putih */
+.header-area .header-bottom {
+    background: #ffffff !important;
+    border-top: 1px solid #eee !important;
+    box-shadow: 0px 0px 36px 0px rgba(0,0,0,0.1) !important;
+}
+
+/* Menu navigation dengan warna teks gelap */
+.main-header .main-menu ul li a {
+    color: #002e5b !important;
+    font-weight: 500;
+    padding: 39px 19px;
+    display: block;
+    font-size: 14px;
+    text-transform: capitalize;
+}
+
+/* Menu hover effect */
+.main-header .main-menu ul li:hover > a {
+    color: #fc3f00 !important;
+}
+
+/* Submenu styling */
+.main-header .main-menu ul ul.submenu {
+    background: #fff !important;
+    border-top: 5px solid #fc3f00 !important;
+}
+
+.main-header .main-menu ul ul.submenu > li > a {
+    color: #0b1c39 !important;
+}
+
+.main-header .main-menu ul ul.submenu > li > a:hover {
+    color: #fc3f00 !important;
+}
+
+/* Sticky header */
+.sticky-bar {
+    background: #fff !important;
+}
+
+/* Mobile menu */
+.slicknav_menu .slicknav_icon-bar {
+    background-color: #fc3f00 !important;
+}
+
+.slicknav_menu .slicknav_nav a:hover {
+    background: transparent !important;
+    color: #fc3f00 !important;
+}
+
+/* Search box */
+.header-area .search-box input {
+    border: 1px solid #ddd !important;
+    color: #000 !important;
+}
+
+/* Header top tetap hitam */
+.header-area .header-top {
+    background: #000000 !important;
+}
+
+.header-area .header-top .header-info-left ul li {
+    color: #fff !important;
+}
+
+.header-area .header-top .header-info-right .header-social li a {
+    color: #fff !important;
+}
+
+.header-area .header-top .header-info-right .header-social li a:hover {
+    color: #fc3f00 !important;
+}

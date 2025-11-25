@@ -1,0 +1,226 @@
+/* Universal Elegant Theme - Override Semua Warna */
+
+/* Sidebar Universal */
+.admin-sidebar, .sidebar, .panel-sidebar, .student-panel, .dashboard-sidebar,
+aside[style*="background"], aside[style*="linear-gradient"] {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 50%, #2c3e50 100%) !important;
+    box-shadow: 4px 0 20px rgba(0,0,0,0.15) !important;
+    border-right: 1px solid rgba(255,255,255,0.1) !important;
+}
+
+/* Panel Headers */
+.admin-logo, .admin-logo h4, .sidebar-title, .panel-title {
+    background: linear-gradient(135deg, #1a252f 0%, #2c3e50 100%) !important;
+    color: #ecf0f1 !important;
+    padding: 20px !important;
+    margin: 0 !important;
+    text-align: center !important;
+}
+
+/* Menu Items Universal */
+.admin-nav ul li a, .sidebar-menu li a, .nav-sidebar li a,
+aside ul li a, .sidebar ul li a {
+    color: #bdc3c7 !important;
+    background: transparent !important;
+    padding: 15px 20px !important;
+    transition: all 0.3s ease !important;
+}
+
+.admin-nav ul li a:hover, .sidebar-menu li a:hover, .nav-sidebar li a:hover,
+aside ul li a:hover, .sidebar ul li a:hover {
+    background: linear-gradient(90deg, rgba(52, 152, 219, 0.2) 0%, transparent 100%) !important;
+    color: #3498db !important;
+    padding-left: 25px !important;
+}
+
+.admin-nav ul li.active a, .sidebar-menu li.active a, .nav-sidebar li.active a,
+aside ul li.active a, .sidebar ul li.active a,
+.admin-nav ul li a.active, .sidebar-menu li a.active, .nav-sidebar li a.active {
+    background: linear-gradient(90deg, rgba(52, 152, 219, 0.3) 0%, transparent 100%) !important;
+    color: #3498db !important;
+}
+
+/* Navbar Universal */
+.header-area .header-bottom, .navbar, .main-nav {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15) !important;
+}
+
+.main-header .main-menu ul li a, .navbar-nav .nav-link {
+    color: #ffffff !important;
+    font-weight: 500 !important;
+}
+
+/* Buttons Universal */
+.btn, .btn-primary, .btn-admin, button[type="submit"], .button,
+input[type="submit"], .submit-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border: none !important;
+    border-radius: 8px !important;
+    color: #ffffff !important;
+    padding: 12px 24px !important;
+    transition: all 0.3s ease !important;
+}
+
+.btn:hover, .btn-primary:hover, .btn-admin:hover, button[type="submit"]:hover {
+    background: linear-gradient(135deg, #5a67d8 0%, #6b46c1 100%) !important;
+    transform: translateY(-2px) !important;
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #48bb78 0%, #38a169 100%) !important;
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, #ed8936 0%, #dd6b20 100%) !important;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%) !important;
+}
+
+/* Cards Universal */
+.card, .content-card, .admin-card, .widget, .box {
+    border: none !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08) !important;
+    background: #ffffff !important;
+}
+
+.card-header, .content-card .card-header, .widget-header {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%) !important;
+    border-radius: 12px 12px 0 0 !important;
+    padding: 16px 20px !important;
+}
+
+/* Tables Universal */
+.table, .admin-table, .data-table {
+    border-radius: 8px !important;
+    overflow: hidden !important;
+}
+
+.table thead th, .admin-table thead th, .data-table thead th {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: #ffffff !important;
+    border: none !important;
+}
+
+/* Forms Universal */
+.form-control, input[type="text"], input[type="email"], input[type="password"], 
+textarea, select, .input {
+    border: 2px solid #e9ecef !important;
+    border-radius: 8px !important;
+    padding: 12px 16px !important;
+    transition: all 0.3s ease !important;
+}
+
+.form-control:focus, input:focus, textarea:focus, select:focus {
+    border-color: #667eea !important;
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25) !important;
+}
+
+/* Alerts Universal */
+.alert, .alert-admin, .message, .notification {
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 16px 20px !important;
+}
+
+.alert-success, .alert-admin.alert-success, .success {
+    background: linear-gradient(135deg, rgba(72, 187, 120, 0.1) 0%, rgba(56, 161, 105, 0.1) 100%) !important;
+    color: #2f855a !important;
+    border-left: 4px solid #48bb78 !important;
+}
+
+.alert-danger, .alert-admin.alert-danger, .error {
+    background: linear-gradient(135deg, rgba(245, 101, 101, 0.1) 0%, rgba(229, 62, 62, 0.1) 100%) !important;
+    color: #c53030 !important;
+    border-left: 4px solid #f56565 !important;
+}
+
+.alert-warning, .alert-admin.alert-warning, .warning {
+    background: linear-gradient(135deg, rgba(237, 137, 54, 0.1) 0%, rgba(221, 107, 32, 0.1) 100%) !important;
+    color: #c05621 !important;
+    border-left: 4px solid #ed8936 !important;
+}
+
+/* Badges Universal */
+.badge, .badge-admin, .label, .tag {
+    border-radius: 6px !important;
+    padding: 6px 12px !important;
+    font-weight: 500 !important;
+}
+
+.badge-success, .badge-admin.badge-success {
+    background: linear-gradient(135deg, #48bb78 0%, #38a169 100%) !important;
+}
+
+.badge-warning, .badge-admin.badge-warning {
+    background: linear-gradient(135deg, #ed8936 0%, #dd6b20 100%) !important;
+}
+
+.badge-danger, .badge-admin.badge-danger {
+    background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%) !important;
+}
+
+.badge-info, .badge-admin.badge-info {
+    background: linear-gradient(135deg, #4299e1 0%, #3182ce 100%) !important;
+}
+
+/* Navigation Tabs Universal */
+.nav-tabs .nav-link, .tab-link {
+    border: none !important;
+    border-radius: 8px 8px 0 0 !important;
+    color: #6c757d !important;
+}
+
+.nav-tabs .nav-link.active, .tab-link.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: #ffffff !important;
+}
+
+/* Pagination Universal */
+.pagination .page-link, .page-link {
+    border: 1px solid #dee2e6 !important;
+    color: #667eea !important;
+    border-radius: 6px !important;
+    margin: 0 2px !important;
+}
+
+.pagination .page-link:hover, .page-link:hover {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: #ffffff !important;
+}
+
+.pagination .page-item.active .page-link {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+/* Stats Cards Universal */
+.stats-card, .stat-box, .metric-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%) !important;
+    border-radius: 12px !important;
+    padding: 24px !important;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08) !important;
+    border-left: 4px solid #667eea !important;
+}
+
+/* Override inline styles */
+*[style*="background: linear-gradient(135deg, #17a2b8"],
+*[style*="background: linear-gradient(135deg, #28a745"],
+*[style*="background: linear-gradient(135deg, #dc3545"] {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 50%, #2c3e50 100%) !important;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .admin-sidebar, .sidebar {
+        width: 100% !important;
+        position: relative !important;
+        height: auto !important;
+    }
+    
+    .admin-main, .main-content {
+        margin-left: 0 !important;
+    }
+}

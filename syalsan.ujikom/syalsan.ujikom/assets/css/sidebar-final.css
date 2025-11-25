@@ -1,0 +1,143 @@
+/* Final Sidebar Override - Prioritas Tertinggi */
+
+/* Sidebar Container */
+.admin-sidebar, .sidebar, .panel-sidebar, .student-panel, .dashboard-sidebar {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 50%, #2c3e50 100%) !important;
+    box-shadow: 4px 0 20px rgba(0,0,0,0.15) !important;
+    border-right: 1px solid rgba(255,255,255,0.1) !important;
+    width: 250px !important;
+    height: 100vh !important;
+    position: fixed !important;
+    left: 0 !important;
+    top: 0 !important;
+    z-index: 1000 !important;
+}
+
+/* Panel Header/Title */
+.admin-logo, .sidebar-header {
+    background: linear-gradient(135deg, #1a252f 0%, #2c3e50 100%) !important;
+    padding: 20px !important;
+    margin: 0 !important;
+    border-bottom: 2px solid rgba(52, 152, 219, 0.3) !important;
+}
+
+.admin-logo h4, .sidebar-title, .panel-title {
+    color: #ecf0f1 !important;
+    font-weight: 600 !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase !important;
+    margin: 0 !important;
+    font-size: 16px !important;
+    text-align: center !important;
+}
+
+/* Navigation Menu */
+.admin-nav, .sidebar-nav {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.admin-nav ul, .sidebar-menu, .nav-sidebar {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.admin-nav ul li, .sidebar-menu li, .nav-sidebar li {
+    border-bottom: 1px solid rgba(255,255,255,0.08) !important;
+    transition: all 0.3s ease !important;
+    margin: 0 !important;
+}
+
+.admin-nav ul li a, .sidebar-menu li a, .nav-sidebar li a {
+    color: #bdc3c7 !important;
+    padding: 15px 20px !important;
+    display: block !important;
+    text-decoration: none !important;
+    font-weight: 400 !important;
+    transition: all 0.3s ease !important;
+    position: relative !important;
+    font-size: 14px !important;
+    border: none !important;
+    background: transparent !important;
+}
+
+.admin-nav ul li a:hover, .sidebar-menu li a:hover, .nav-sidebar li a:hover {
+    background: linear-gradient(90deg, rgba(52, 152, 219, 0.2) 0%, transparent 100%) !important;
+    color: #3498db !important;
+    padding-left: 25px !important;
+    transform: translateX(5px) !important;
+    text-decoration: none !important;
+}
+
+.admin-nav ul li a::before, .sidebar-menu li a::before, .nav-sidebar li a::before {
+    content: '' !important;
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 0 !important;
+    height: 100% !important;
+    background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+    transition: width 0.3s ease !important;
+}
+
+.admin-nav ul li a:hover::before, .sidebar-menu li a:hover::before, .nav-sidebar li a:hover::before {
+    width: 4px !important;
+}
+
+/* Active Menu Item */
+.admin-nav ul li.active a, .sidebar-menu li.active a, .nav-sidebar li.active a,
+.admin-nav ul li a.active, .sidebar-menu li a.active, .nav-sidebar li a.active {
+    background: linear-gradient(90deg, rgba(52, 152, 219, 0.3) 0%, transparent 100%) !important;
+    color: #3498db !important;
+    font-weight: 500 !important;
+}
+
+.admin-nav ul li.active a::before, .sidebar-menu li.active a::before, .nav-sidebar li.active a::before,
+.admin-nav ul li a.active::before, .sidebar-menu li a.active::before, .nav-sidebar li a.active::before {
+    width: 4px !important;
+}
+
+/* Logout Button */
+.admin-nav ul li:last-child a, .logout-btn, 
+.sidebar-menu li:last-child a, .nav-sidebar li:last-child a {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%) !important;
+    color: #ffffff !important;
+    margin: 10px !important;
+    border-radius: 8px !important;
+    text-align: center !important;
+}
+
+.admin-nav ul li:last-child a:hover, .logout-btn:hover,
+.sidebar-menu li:last-child a:hover, .nav-sidebar li:last-child a:hover {
+    background: linear-gradient(135deg, #c0392b 0%, #a93226 100%) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3) !important;
+    padding-left: 20px !important;
+}
+
+/* Main Content Adjustment */
+.admin-main, .main-content {
+    margin-left: 250px !important;
+    padding: 20px !important;
+    min-height: 100vh !important;
+    background: #f8f9fa !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .admin-sidebar, .sidebar, .panel-sidebar, .student-panel, .dashboard-sidebar {
+        width: 100% !important;
+        position: relative !important;
+        height: auto !important;
+    }
+    
+    .admin-main, .main-content {
+        margin-left: 0 !important;
+    }
+}
+
+/* Remove any conflicting inline styles */
+.admin-sidebar[style] {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 50%, #2c3e50 100%) !important;
+}
